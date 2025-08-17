@@ -19,26 +19,19 @@ namespace _3OLIDTS_ErnestoVazquez_02_IA
             InitializeComponent();
         }
 
-        // Se ejecuta cuando el formulario se carga
+        // Se ejecuta cuando carga el formulario
         private void Form1_Load(object sender, EventArgs e)
         {
-            // Cambiar el fondo del formulario
-            this.BackColor = Color.LightBlue;
-
             // Estilo del Label
             lbaviso.Text = "Ingrese su nombre:";
             lbaviso.Font = new Font("Segoe UI", 12, FontStyle.Bold);
             lbaviso.ForeColor = Color.DarkSlateGray;
 
-            // Texto inicial del TextBox
-            tbnombre.Text = "Escribe tu nombre";
-            tbnombre.Click += tbnombre_Click;
-
             // Deshabilitar el botón hasta que haya texto
             btSaludo.Enabled = false;
         }
 
-        // Se ejecuta cuando se hace clic en el botón 1
+        // Se ejecuta cuando se hace clic en el botón Aceptar
         private void btSaludo_Click(object sender, EventArgs e)
         {
             string nombre = tbnombre.Text.Trim();
@@ -52,7 +45,7 @@ namespace _3OLIDTS_ErnestoVazquez_02_IA
             }
         }
 
-        // Se ejecuta cuando se hace clic en el botón 2
+        // Se ejecuta cuando se hace clic en el botón Cancelar
         private void btCancelar_Click(object sender, EventArgs e)
         {
             Application.Exit();
@@ -76,7 +69,7 @@ namespace _3OLIDTS_ErnestoVazquez_02_IA
 
         private void lbaviso_Click(object sender, EventArgs e)
         {
-            // No se usa, pero puedes agregar funcionalidad si lo deseas
+            //Puedes agregar funcionalidad si lo deseas
         }
     }
 }
